@@ -1,0 +1,9 @@
+📡 Listening for Cowrie events... (Press Ctrl+C to stop)
+
+[2025-09-25T06:35:18.159007Z] 🔗 Connection opened from 127.0.0.1
+[2025-09-25T06:35:18.159790Z] 📜 Remote SSH version: SSH-2.0-OpenSSH_8.2p1 Ubuntu-4ubuntu0.13
+[2025-09-25T06:35:18.161095Z] 📜 SSH client hassh fingerprint: c11b200866cf918393e62ea25d851d90
+[2025-09-25T06:35:26.250033Z] ❌ Failed login from 127.0.0.1 → User: 'ssh_server02' | Pass: 'kuo2234'
+[2025-09-25T06:35:32.810485Z] ❌ Failed login from 127.0.0.1 → User: 'ssh_server02' | Pass: 'sshptopo256'
+[2025-09-25T06:35:40.987613Z] ❌ Failed login from 127.0.0.1 → User: 'ssh_server02' | Pass: 'jamesaddiop25'
+[2025-09-25T06:35:41.991413Z] 🔒 Session closed from 127.0.0.1
